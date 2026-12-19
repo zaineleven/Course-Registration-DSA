@@ -1,0 +1,8 @@
+# COURSE|code|title|credits
+# SECTION|code|letter|capacity|day1|day2|start|duration
+# PREREQ|prerequisite|course
+COURSE|CS499|Testing|3
+SECTION|CS499|A|30|0|2|10|2
+COURSE|CS451|Data Structures|2
+SECTION|CS451|A|100|3|0|10|2
+COURSE|CS101|DS Lab|3

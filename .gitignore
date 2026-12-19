@@ -1,0 +1,8 @@
+﻿*.exe
+*.o
+*.obj
+.vscode/
+.idea/
+.vs/
+src/tests/tmp/*
+!src/tests/tmp/.gitkeep
